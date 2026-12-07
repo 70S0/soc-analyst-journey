@@ -32,7 +32,7 @@ soc-analyst-journey/
 | 1 | Network Traffic & DNS/HTTP Analysis | Wireshark & Packet Triage | ✅ Completed |
 | 2 | Windows Event Logs & Sysmon Triage | Process Trees & Suspicious Execution | ✅ Completed |
 | 3 | Home SOC Lab (Wazuh + Sysmon + Atomic Red Team) | Purple Teaming & Rule Writing | ✅ Completed |
-| 4 | Phishing Email Investigation Write-ups | Header & Payload Analysis | ⏳ Planned |
+| 4 | Phishing Email Investigation Write-ups | Header & Payload Analysis | ✅ Completed |
 | 5 | Custom Sigma Detection Rules | MITRE ATT&CK Mapped Detections | ✅ Completed |
 
 ---
