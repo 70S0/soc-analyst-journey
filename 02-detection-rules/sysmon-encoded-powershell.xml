@@ -1,0 +1,15 @@
+<!-- Custom Wazuh Detection Rule: Suspicious Encoded PowerShell Execution -->
+<!-- Tested on Wazuh v4.9.2 + Sysmon v15.22 (SwiftOnSecurity config) -->
+<!-- MITRE ATT&CK: T1059.001 (Command and Scripting Interpreter: PowerShell) -->
+
+<group name="sysmon,powershell,custom_detection,">
+  <rule id="100101" level="12">
+    <if_group>sysmon_event1</if_group>
+    <field name="win.eventdata.image" type="pcre2">(?i)powershell\.exe$</field>
+    <field name="win.eventdata.commandLine" type="pcre2">(?i)\s-(e|ec|enc|encodedcommand)\s</field>
+    <description>Custom Detection: Suspicious Encoded PowerShell Command Executed (Sysmon)</description>
+    <mitre>
+      <id>T1059.001</id>
+    </mitre>
+  </rule>
+</group>
