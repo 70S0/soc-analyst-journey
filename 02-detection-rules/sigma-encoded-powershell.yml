@@ -1,0 +1,27 @@
+title: Suspicious Encoded PowerShell Command Execution
+id: 8f4b2c1a-9d3e-4f7a-b2c1-0100101abcde
+status: experimental
+description: Detects execution of PowerShell with Base64 encoded command flags (-enc / -EncodedCommand), commonly used by attackers to obfuscate malicious scripts.
+author: Hossam Metwlly (70S0)
+date: 2026-12-07
+logsource:
+    category: process_creation
+    product: windows
+detection:
+    selection_img:
+        Image|endswith:
+            - '\powershell.exe'
+            - '\pwsh.exe'
+    selection_cli:
+        CommandLine|contains:
+            - ' -e '
+            - ' -ec '
+            - ' -enc '
+            - ' -EncodedCommand '
+    condition: selection_img and selection_cli
+falsepositives:
+    - Legitimate administrative or deployment scripts using encoded arguments
+level: high
+tags:
+    - attack.execution
+    - attack.t1059.001
