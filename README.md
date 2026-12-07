@@ -1,6 +1,6 @@
 # 🛡️ SOC Analyst & Blue Team Portfolio
 
-Welcome to my hands-on **Security Operations Center (SOC)** & **Blue Team** portfolio.  
+Welcome to my hands-on **Security Operations Center (SOC)** & **Blue Team** portfolio.
 This repository documents my practical work in **Threat Detection, Log Analysis, Incident Investigation, and Home Lab Engineering**.
 
 ---
@@ -29,11 +29,11 @@ soc-analyst-journey/
 
 | # | Project / Lab | Focus | Status |
 |---|---|---|---|
-| 1 | Network Traffic & DNS/HTTP Analysis | Wireshark & Packet Triage | 🔄 In Progress |
-| 2 | Windows Event Logs & Sysmon Triage | Process Trees & Suspicious Execution | ⏳ Planned |
-| 3 | Home SOC Lab (Wazuh + Sysmon + Atomic Red Team) | Purple Teaming & Rule Writing | ⏳ Planned |
+| 1 | Network Traffic & DNS/HTTP Analysis | Wireshark & Packet Triage | ✅ Completed |
+| 2 | Windows Event Logs & Sysmon Triage | Process Trees & Suspicious Execution | ✅ Completed |
+| 3 | Home SOC Lab (Wazuh + Sysmon + Atomic Red Team) | Purple Teaming & Rule Writing | ✅ Completed |
 | 4 | Phishing Email Investigation Write-ups | Header & Payload Analysis | ⏳ Planned |
-| 5 | Custom Sigma Detection Rules | MITRE ATT&CK Mapped Detections | ⏳ Planned |
+| 5 | Custom Sigma Detection Rules | MITRE ATT&CK Mapped Detections | ✅ Completed |
 
 ---
 
